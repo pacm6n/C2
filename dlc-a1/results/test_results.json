@@ -1,0 +1,185 @@
+{
+  "rule": "max_f1",
+  "thresholds": {
+    "logreg": 0.7654799222946167,
+    "hist_gb": 0.7975369834526477,
+    "mlp_42": 0.6329012513160706,
+    "mlp_43": 0.8100898861885071,
+    "mlp_44": 0.8778688311576843
+  },
+  "best_model": "mlp_43",
+  "test_metrics": {
+    "logreg": {
+      "PR_AUC": 0.9768585354102268,
+      "F1": 0.9351028088946689,
+      "precision": 0.9291979949874687,
+      "recall": 0.9410831498998552,
+      "FPR": 0.012939841902042247,
+      "ROC_AUC": 0.995775612992935,
+      "accuracy": 0.9800317697060089,
+      "tp": 47456,
+      "fp": 3616,
+      "fn": 2971,
+      "tn": 275831
+    },
+    "hist_gb": {
+      "PR_AUC": 0.9973572229334774,
+      "F1": 0.9970235732994682,
+      "precision": 0.9976372480889507,
+      "recall": 0.996410653023182,
+      "FPR": 0.00042584103604619125,
+      "ROC_AUC": 0.999905152680056,
+      "accuracy": 0.9990905618508885,
+      "tp": 50246,
+      "fp": 119,
+      "fn": 181,
+      "tn": 279328
+    },
+    "mlp_42": {
+      "PR_AUC": 0.9996127615913153,
+      "F1": 0.9935985867267441,
+      "precision": 0.9945362791067313,
+      "recall": 0.992662660876118,
+      "FPR": 0.0009840864278378369,
+      "ROC_AUC": 0.999918611265726,
+      "accuracy": 0.9980447079794104,
+      "tp": 50057,
+      "fp": 275,
+      "fn": 370,
+      "tn": 279172
+    },
+    "mlp_43": {
+      "PR_AUC": 0.9996845909005998,
+      "F1": 0.9938493029541231,
+      "precision": 0.9959770572771449,
+      "recall": 0.9917306205009221,
+      "FPR": 0.0007228562124481565,
+      "ROC_AUC": 0.9999308216675278,
+      "accuracy": 0.9981235259523333,
+      "tp": 50010,
+      "fp": 202,
+      "fn": 417,
+      "tn": 279245
+    },
+    "mlp_44": {
+      "PR_AUC": 0.9996729813444425,
+      "F1": 0.9943491603189895,
+      "precision": 0.9959415907372777,
+      "recall": 0.9927618141075217,
+      "FPR": 0.0007300132046506136,
+      "ROC_AUC": 0.9999304484684282,
+      "accuracy": 0.9982750989771852,
+      "tp": 50062,
+      "fp": 204,
+      "fn": 365,
+      "tn": 279243
+    }
+  },
+  "per_attack": [
+    {
+      "attack": "Bot",
+      "detected": 115,
+      "total": 210
+    },
+    {
+      "attack": "DDoS",
+      "detected": 19191,
+      "total": 19202
+    },
+    {
+      "attack": "DoS GoldenEye",
+      "detected": 1536,
+      "total": 1542
+    },
+    {
+      "attack": "DoS Hulk",
+      "detected": 25697,
+      "total": 25903
+    },
+    {
+      "attack": "DoS Slowhttptest",
+      "detected": 777,
+      "total": 784
+    },
+    {
+      "attack": "DoS slowloris",
+      "detected": 799,
+      "total": 806
+    },
+    {
+      "attack": "FTP-Patator",
+      "detected": 884,
+      "total": 890
+    },
+    {
+      "attack": "Heartbleed",
+      "detected": 0,
+      "total": 2
+    },
+    {
+      "attack": "Infiltration",
+      "detected": 1,
+      "total": 6
+    },
+    {
+      "attack": "PortScan",
+      "detected": 275,
+      "total": 278
+    },
+    {
+      "attack": "SSH-Patator",
+      "detected": 447,
+      "total": 483
+    },
+    {
+      "attack": "Web Attack - Brute Force",
+      "detected": 196,
+      "total": 220
+    },
+    {
+      "attack": "Web Attack - Sql Injection",
+      "detected": 1,
+      "total": 3
+    },
+    {
+      "attack": "Web Attack - XSS",
+      "detected": 91,
+      "total": 98
+    }
+  ],
+  "summary": [
+    {
+      "model": "Logistic regression",
+      "PR_AUC": "0.9769",
+      "F1": "0.9351",
+      "precision": "0.9292",
+      "recall": "0.9411",
+      "FPR": "0.0129",
+      "ROC_AUC": "0.9958",
+      "train_time_s": 52.9,
+      "infer_s_per_10k": 0.0026
+    },
+    {
+      "model": "HistGradientBoosting",
+      "PR_AUC": "0.9974",
+      "F1": "0.9970",
+      "precision": "0.9976",
+      "recall": "0.9964",
+      "FPR": "0.0004",
+      "ROC_AUC": "0.9999",
+      "train_time_s": 12.0,
+      "infer_s_per_10k": 0.0118
+    },
+    {
+      "model": "MLP (mean \u00b1 std, 3 seeds)",
+      "PR_AUC": "0.9997 \u00b1 0.0000",
+      "F1": "0.9939 \u00b1 0.0004",
+      "precision": "0.9955 \u00b1 0.0008",
+      "recall": "0.9924 \u00b1 0.0006",
+      "FPR": "0.0008 \u00b1 0.0001",
+      "ROC_AUC": "0.9999 \u00b1 0.0000",
+      "train_time_s": 85.1,
+      "infer_s_per_10k": 0.0009
+    }
+  ]
+}
