@@ -1,0 +1,20 @@
+{
+  "logreg": {
+    "params": {
+      "C": 10.0
+    },
+    "val_PR_AUC": 0.9769822278277679,
+    "train_time_s": 52.93130445480347,
+    "infer_s_per_10k_flows": 0.0025630950927734374
+  },
+  "hist_gb": {
+    "params": {
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 31,
+      "max_iter": 200
+    },
+    "val_PR_AUC": 0.9959970860599393,
+    "train_time_s": 12.016427040100098,
+    "infer_s_per_10k_flows": 0.011820316314697266
+  }
+}

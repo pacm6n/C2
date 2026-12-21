@@ -1,0 +1,27 @@
+[
+  {
+    "C":0.001,
+    "val_PR_AUC":0.95933,
+    "fit_seconds":0.9
+  },
+  {
+    "C":0.01,
+    "val_PR_AUC":0.96867,
+    "fit_seconds":1.9
+  },
+  {
+    "C":0.1,
+    "val_PR_AUC":0.97406,
+    "fit_seconds":3.7
+  },
+  {
+    "C":1.0,
+    "val_PR_AUC":0.97617,
+    "fit_seconds":7.9
+  },
+  {
+    "C":10.0,
+    "val_PR_AUC":0.9765,
+    "fit_seconds":10.8
+  }
+]
