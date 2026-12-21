@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "split": "70/15/15 stratified by attack label",
+  "n_train": 1539412,
+  "n_val": 329874,
+  "n_test": 329874,
+  "sha256": {
+    "train": "50d545e15982fd5f42a649388b5fc59cdf55c8fabe3560ace6208bdf24aebfe3",
+    "val": "ab038c9b3639fc8cd6cf97863415deb6aa501a70b7e5c99c71671bb84099e8f2",
+    "test": "3a73c3d89ee4d7c1c008e2a08395f49a997afd23e58f707ac8d7537b108db4d0"
+  }
+}
